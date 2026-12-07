@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="JS-Innov.IA">
+<title>JS-Innov.IA</title>
+<defs>
+<linearGradient id="egold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5CF41"/><stop offset=".55" stop-color="#D4AF37"/><stop offset="1" stop-color="#B8912A"/></linearGradient>
+<linearGradient id="ering" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#D4AF37"/><stop offset=".55" stop-color="#F5CF41"/><stop offset=".8" stop-color="#F5CF41"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+<radialGradient id="ebg" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="#1A0F3A"/><stop offset=".55" stop-color="#0D0A22"/><stop offset="1" stop-color="#060610"/></radialGradient>
+<radialGradient id="enode" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#06B6D4" stop-opacity=".55"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+</defs><circle cx="256" cy="256" r="236" fill="url(#ebg)"/>
+<circle cx="256" cy="256" r="176" fill="none" stroke="#7C3AED" stroke-opacity=".28" stroke-width="2"/>
+<path d="M437.9 151 A210 210 0 1 1 361 74.1" fill="none" stroke="url(#ering)" stroke-width="18" stroke-linecap="round"/>
+<path d="M196 156 V300 A48 48 0 0 1 100 300" fill="none" stroke="url(#egold)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355.9 175.4 A44 44 0 1 0 316 238 A44 44 0 1 1 276 300.6" fill="none" stroke="url(#egold)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M372 152 L398 116" fill="none" stroke="#06B6D4" stroke-width="9" stroke-linecap="round"/>
+<circle cx="404" cy="108" r="44" fill="url(#enode)"/>
+<circle cx="404" cy="108" r="17" fill="#06B6D4"/>
+<circle cx="196" cy="108" r="19" fill="#06B6D4"/>
+</svg>

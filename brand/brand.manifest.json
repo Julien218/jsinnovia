@@ -3,7 +3,7 @@
   "brand": "JS-Innov.IA",
   "status": "production",
   "locale": "fr-BE",
-  "lastAligned": "2026-09-23",
+  "lastAligned": "2026-12-07",
   "repository": {
     "fullName": "Julien218/jsinnovia",
     "productionBranch": "main"
@@ -30,8 +30,49 @@
   },
   "assets": {
     "graphicLogo": {
-      "status": "missing-from-production-repository",
-      "policy": "do-not-invent-or-generate"
+      "status": "canonical",
+      "since": "2026-12-07",
+      "concept": "Monogramme JS or dans un anneau or, nœuds cyan, disque nuit — « Vision meets intelligence »",
+      "directory": "brand/logo/",
+      "master": "brand/logo/jsinnovia-emblem.svg",
+      "lockups": {
+        "horizontalDark": "brand/logo/logo-horizontal-dark.svg",
+        "horizontalLight": "brand/logo/logo-horizontal-light.svg",
+        "stackedDark": "brand/logo/logo-stacked-dark.svg",
+        "stackedLight": "brand/logo/logo-stacked-light.svg"
+      },
+      "monochrome": {
+        "gold": "brand/logo/jsinnovia-emblem-gold.svg",
+        "white": "brand/logo/jsinnovia-emblem-white.svg",
+        "night": "brand/logo/jsinnovia-emblem-night.svg"
+      },
+      "icons": {
+        "faviconSvg": "brand/logo/favicon.svg",
+        "faviconIco": "brand/logo/favicon.ico",
+        "favicon32": "brand/logo/favicon-32.png",
+        "appleTouch": "brand/logo/apple-touch-icon.png",
+        "pwa192": "brand/logo/icon-192.png",
+        "pwa512": "brand/logo/icon-512.png",
+        "pwaMaskable512": "brand/logo/icon-maskable-512.png"
+      },
+      "raster": [
+        "brand/logo/jsinnovia-emblem-512.png",
+        "brand/logo/jsinnovia-emblem-256.png",
+        "brand/logo/jsinnovia-emblem-256.webp"
+      ],
+      "socialImage": "brand/logo/og-image.png",
+      "wordmarkFont": "Inter Black (OFL), vectorisée",
+      "minSizePx": {
+        "emblem": 24,
+        "horizontalLockupWidth": 120
+      },
+      "clearSpace": "0.25 × diamètre de l'emblème",
+      "deprecated": [
+        "logo-phenix.webp",
+        "og-logo.png",
+        "jsinnovia-companion.png (comme logo ; reste l'avatar du Compagnon)"
+      ],
+      "policy": "use-as-is-do-not-redraw"
     }
   },
   "agentPolicy": {
@@ -43,11 +84,12 @@
     ],
     "forbidden": [
       "mix-client-brand-assets",
-      "generate-logo",
       "redraw-logo",
       "invent-claim",
       "adopt-client-palette",
-      "use-miss-mister-feather-motif"
+      "use-miss-mister-feather-motif",
+      "generate-alternative-logo",
+      "recolor-or-distort-logo"
     ],
     "qualityGate": [
       "brand-scope-confirmed",
@@ -55,7 +97,8 @@
       "no-cross-brand-contamination",
       "facts-confirmed",
       "orthography-validated",
-      "exclusive-campaign-motifs-excluded"
+      "exclusive-campaign-motifs-excluded",
+      "canonical-logo-files-used"
     ]
   }
 }
