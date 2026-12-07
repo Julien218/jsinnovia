@@ -18,6 +18,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JS-Innov.IA | Intelligence artificielle & automatisation">
   <meta name="twitter:description" content="Agents IA, automatisations, sites intelligents et applications professionnelles sur mesure pour entreprises en Belgique.">
+  <link rel="icon" href="/brand/logo/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="/brand/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="/brand/logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://jsinnovia.com/brand/logo/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo JS-Innov.IA — Automatisation intelligente amplifiée par l’humain">
+  <meta name="twitter:image" content="https://jsinnovia.com/brand/logo/og-image.png">
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     :root{--gold:#D4AF37;--gold-l:#F5CF41;--purple:#7C3AED;--cyan:#06B6D4;--bg:#060610;--card:rgba(255,255,255,0.03);--border:rgba(255,255,255,0.08)}
@@ -66,9 +74,19 @@
     footer p{font-size:0.85rem;color:rgba(255,255,255,0.3)}
     footer .slogan{color:var(--gold);font-weight:600;font-size:0.9rem;margin-bottom:8px;letter-spacing:1px}
     @media(max-width:640px){.stats{gap:20px}.hero{padding-top:60px}}
+    .topbar{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px clamp(20px,4vw,48px)}
+    .topbar .logo img{display:block;height:44px;width:auto}
+    .topbar nav a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.9rem;font-weight:600;margin-left:24px}
+    .topbar nav a:hover{color:var(--gold)}
+    @media(max-width:640px){.topbar nav{display:none}}
+    footer .footer-logo{display:block;width:72px;height:72px;margin:0 auto 16px}
   </style>
 </head>
 <body>
+  <header class="topbar">
+    <a href="/" class="logo" aria-label="JS-Innov.IA — accueil"><img src="/brand/logo/logo-horizontal-dark.svg" alt="JS-Innov.IA" width="185" height="44"></a>
+    <nav><a href="#services">Services</a><a href="/web-studio.html">Web Studio</a><a href="#contact">Contact</a></nav>
+  </header>
   <section class="hero">
     <div class="hero-content">
       <div class="badge">✦ AUTOMATISATION INTELLIGENTE AMPLIFIÉE PAR L HUMAIN</div>
@@ -174,6 +192,7 @@
   </section>
 
   <footer>
+    <img class="footer-logo" src="/brand/logo/jsinnovia-emblem.svg" alt="" width="72" height="72" loading="lazy">
     <p class="slogan">WHEN VISION MEETS INTELLIGENCE</p>
     <p>© 2026 JS-Innov.IA — Tous droits réservés</p>
   </footer>

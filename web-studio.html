@@ -7,6 +7,10 @@
   <title>Web Studio | JS-Innov.IA</title>
   <meta name="description" content="Explorez des concepts de sites web nouvelle génération et visualisez instantanément votre entreprise dans le style de votre choix.">
   <link rel="canonical" href="https://jsinnovia.com/web-studio.html">
+  <link rel="icon" href="/brand/logo/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="/brand/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="/brand/logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://jsinnovia.com/brand/logo/og-image.png">
   <style>
     *{box-sizing:border-box;margin:0;padding:0}
     :root{--bg:#070709;--panel:rgba(255,255,255,.045);--line:rgba(255,255,255,.10);--gold:#d8b85a;--gold2:#f4dc8a;--text:#f7f7f4;--muted:#aaa9a3}
@@ -15,7 +19,7 @@
     a{color:inherit;text-decoration:none}
     header{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(7,7,9,.70);border-bottom:1px solid var(--line)}
     .nav{max-width:1380px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .brand{font-weight:900;letter-spacing:.05em}.brand span{color:var(--gold)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--muted)}.brand img{display:block;height:38px;width:auto}
     .navlinks{display:flex;gap:10px;flex-wrap:wrap}
     .pill,.cta{padding:11px 16px;border-radius:999px;border:1px solid var(--line);font-size:13px}
     .cta{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111;border:none;font-weight:800}
@@ -72,7 +76,7 @@
 <body>
 <header>
   <div class="nav">
-    <a href="/" class="brand">JS-<span>Innov.IA</span> / Web Studio</a>
+    <a href="/" class="brand" aria-label="JS-Innov.IA — Web Studio"><img src="/brand/logo/logo-horizontal-dark.svg" alt="JS-Innov.IA" width="160" height="38"><span>/ Web Studio</span></a>
     <div class="navlinks">
       <a class="pill" href="#gallery">Explorer</a>
       <a class="pill" href="#studio">Tester mon entreprise</a>
